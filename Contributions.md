@@ -1,0 +1,1 @@
+Draft - Here we are going to learn how the structure of our project works and how we can contribute. This includes making pull requests and reviewing them.

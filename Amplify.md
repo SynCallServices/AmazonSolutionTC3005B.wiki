@@ -54,7 +54,7 @@ Perfect! Now that we have our project and all it's dependencies installed we can
     ```
     Type "Y" or press enter to continue.
 
-    Now come the super important part, authentication. A prompt like this should appear:
+    Now comes the super important part, authentication. A prompt like this should appear:
 
     ```
     ? Select the authentication method you want to use: (Use arrow keys)

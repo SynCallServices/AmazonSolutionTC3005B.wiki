@@ -36,7 +36,7 @@ Once you have all our pre-requisites, we can start downloading the project into 
 
     - ``` git push -u origin <remote-branch> ``` 
 
-    Note that is the remote branch does not exist it will create it for you.
+    Note that if the remote branch does not exist it will create it for you.
 
 Perfect! Now you have the project's code install in your machine and can start contributing! 😁
 

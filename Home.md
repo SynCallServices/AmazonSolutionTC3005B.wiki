@@ -7,3 +7,5 @@ Obviously a major dependency for understanding anything from this wiki is the pr
 ## Amplify
 
    - [Get Amplify CLI](Amplify)
+   - [Connect to DynamoDB](Connecting-to-DynamoDB)
+   - [Connect to S3](Connecting-to-S3)

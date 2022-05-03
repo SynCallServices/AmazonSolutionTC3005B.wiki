@@ -4,7 +4,7 @@ In this document we will explained how to correctly connect and set up amplify i
 
 ## Pre-requisites
 
-- Have the copy of the projects code in your local machine. In case, you don't already have it installed, you can follow the [guide](https://github.com/SynCallServices/AmazonSolutionTC3005B/wiki/Code-Formatting-Guide) on downloading project and it's dependencies.
+- Have the copy of the projects code in your local machine. In case, you don't already have it installed, you can follow the [setting up guide](Setting-Up) on downloading project and it's dependencies.
 
 - Open a terminal instance and locate yourself in the directory the project is located in.
 

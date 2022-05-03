@@ -1,4 +1,4 @@
-As many as you have heard, Amplify serves as the heart of our project. It serves as the host of both or backend and frontend code, and it is important that while working on the project we know how to connect and use Amplify. 
+As many as you have heard, Amplify serves as the heart of our project. It functions as the host of both or backend and frontend code, and it is important that while working on the project we know how to connect and use Amplify. 
 
 In this document we will explained how to correctly connect and set up amplify in our local machine.
 

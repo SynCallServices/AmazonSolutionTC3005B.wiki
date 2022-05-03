@@ -110,8 +110,8 @@ Perfect! Now that we have our project and all it's dependencies installed we can
     │ Storage  │ syncallmain     │ Update    │ awscloudformation │
     └──────────┴─────────────────┴───────────┴───────────────────┘
 
-    GraphQL endpoint: https://jsiqzfygebh6tollpyhtojjhde.appsync-api.us-east-1.amazonaws.com/graphql
-    GraphQL API KEY: da2-htcnegqisvfa3lz7732633srka
+    GraphQL endpoint: https://*****.appsync-api.us-east-1.amazonaws.com/graphql
+    GraphQL API KEY: *****
 
     GraphQL transformer version: 2
 

@@ -119,7 +119,7 @@ Perfect! Now that we have our project and all it's dependencies installed we can
 
     If your terminal looks like this congratulations!🥳 You have successfully installed the Amplify CLI and connected it to our amplify project! You can now start performing Amplify commands. Just keep in mind that whatever changes you make to the Amplify project would be reflected in everyone's project.
 
-Any questions, suggestions or feedback contact [me](https://github.com/mateoglzc).
+Any questions, suggestions or feedback feel free to contact [me](https://github.com/mateoglzc).
 
 
 

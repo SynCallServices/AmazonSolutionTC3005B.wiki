@@ -1,0 +1,1 @@
+Draft - Here we are going to explain how to connect to dynamoDB using the amplify CLI.

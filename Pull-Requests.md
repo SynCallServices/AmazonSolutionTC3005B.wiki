@@ -4,7 +4,7 @@ Making Pull requests is a crucial step in contributing to a project. So let's sa
 
 Thankfully making pull requests is super easy! 
 
-There's three main ways we can make them. They can be done using our terminal, the Github website or Github Desktop. In this document we are going to learn how to make a pull request in all this platforms, but we encourage you to learn how to make a pull request using the terminal.
+There's two main ways we can make them. They can be done using our terminal or the Github website. In this document we are going to learn how to make a pull request on both of these platforms, but we encourage you to learn how to make a pull request using the terminal.
 
 A pre-requisite for making a pull request regardless of the platform you do it in is having your project locally set up. For this you can follow the [Setting up guide](Setting-Up) 
 
@@ -19,7 +19,7 @@ A pre-requisite for making a pull request regardless of the platform you do it i
 
 ### Configuring Github CLI
 
-Once you have install all the pre-requisites, we need to configure the Github CLI. We can do this executing one simple command and following some instructions. 
+Once you have all the pre-requisites, we need to configure the Github CLI. We can do this by executing one simple command and following some instructions. 
 
 - ``` gh auth login ```
 
@@ -38,7 +38,7 @@ Using your arrow keys select **Github.com** and press Enter. Then your screen sh
 > HTTPS
   SSH
 ```
-Choose your preferred protocol (for me it's HTTPS), and press enter. Then your it should ask you if you want to authenticate git with your github credentials, type "Y" or press enter.
+Choose your preferred protocol (for me it's HTTPS), and press enter. Then it should ask you if you want to authenticate git with your github credentials, type "Y" or press enter.
 
 ```
 ? Authenticate Git with your GitHub credentials? (Y/n)
@@ -62,7 +62,7 @@ Now that we have installed and configured Github CLI we are all set to create a 
 
 So imagine I've been working on new design for our app in the branch ***feature/new-design*** and I'm ready to push my changes to the ***main*** branch. 
 
-Firstly I have to make sure my changes are already in the remote repo. I can use ```git push``` to confirm this. If my changes are not yet in the remote repo, this command should push them.
+First, I have to make sure my changes are already in the remote repo. I can use ```git push``` to confirm this. If my changes are not yet in the remote repo, this command should push them.
 
 Made sure of this we can create our pull request using this command:
 
@@ -118,7 +118,7 @@ Excellent! Our pull request is now ready review! 🥳
 
 ### Creating a pull request
 
-Just as creating a pull request in the terminal, imagine I've been working on new design for our app in the branch ***feature/new-design*** and I'm ready to push my changes to the ***main*** branch. 
+Just as creating a pull request in the terminal, imagine I've been working on a new design for our app in the branch ***feature/new-design*** and I'm ready to push my changes to the ***main*** branch. 
 
 Firstly I have to make sure my changes are already in the remote repo. I can go into my branch and check that the last commit matches the last commit made in my local machine.
 
@@ -146,7 +146,7 @@ Now that we are in this page, we can click the "New pull request" button. A bar 
 
 ![image](https://user-images.githubusercontent.com/61241231/166828601-18f754e0-8384-402b-8b58-fe919e9317b7.png)
 
-Here we can change what branch we want to merge into another branch. In this case I want to merge the **feature/new-desing** branch into the **main** branch. Changing this values our page should look like this:
+Here we can change what branch we want to merge into another branch. In this case I want to merge the **feature/new-desing** branch into the **main** branch. After changing these values our page should look like this:
 
 ![image](https://user-images.githubusercontent.com/61241231/166828907-41f6a84f-8d20-44e3-a723-5f1f8b36a3f4.png)
 

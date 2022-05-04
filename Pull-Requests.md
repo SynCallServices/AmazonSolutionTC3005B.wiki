@@ -6,7 +6,7 @@ Thankfully making pull requests is super easy!
 
 There's three main ways we can make them. They can be done using our terminal, the Github website or Github Desktop. In this document we are going to learn how to make a pull request in all this platforms, but we encourage you to learn how to make a pull request using the terminal.
 
-A pre-requisite for making a pull request regardless of the platform you do it in, is having your project locally set up. For this you can follow the [Setting up guide](Setting-Up) 
+A pre-requisite for making a pull request regardless of the platform you do it in is having your project locally set up. For this you can follow the [Setting up guide](Setting-Up) 
 
 ## Terminal
 

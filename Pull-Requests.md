@@ -111,8 +111,48 @@ Excellent! Our pull request is now ready review! 🥳
 
 ## Github Website
 
-- Missing
+### Pre-requisites 
 
-## Github Desktop 
+- Have a github a account.
+- Be a project collaborator. (Most of you are already collaborators, so don't worry about this)
 
-- Missing
+### Creating a pull request
+
+Just as creating a pull request in the terminal, imagine I've been working on new design for our app in the branch ***feature/new-design*** and I'm ready to push my changes to the ***main*** branch. 
+
+Firstly I have to make sure my changes are already in the remote repo. I can go into my branch and check that the last commit matches the last commit made in my local machine.
+
+I can check the last commit in the remote repo here:
+ 
+![image](https://user-images.githubusercontent.com/61241231/166822167-5b0051ee-dd60-4584-a202-8bbac8376702.png)
+
+As you can see, my last commit is named "Design Changes", so now I can go into my terminal and check the last commit I made. I can check this by running this command:
+
+- ``` git show -q ```
+
+After, your terminal should look a little bit like this:
+
+![image](https://user-images.githubusercontent.com/61241231/166822932-f08e85b2-9d53-4e73-8619-af0ef14ba2a0.png)
+
+Perfect! My last local commit matches the commit that is in the local repo! Now I'm ready to make the pull request! 
+
+Thankfully! Creating a pull request in the github website is super easy!
+
+Firstly we go into the pull request tab. You can find it in this nav bar:
+
+![image](https://user-images.githubusercontent.com/61241231/166827872-c4290a34-b6c2-47f8-8450-1afed350a357.png)
+
+Now that we are in this page, we can click the "New pull request" button. A bar similar to this one will appear.
+
+![image](https://user-images.githubusercontent.com/61241231/166828601-18f754e0-8384-402b-8b58-fe919e9317b7.png)
+
+Here we can change what branch we want to merge into another branch. In this case I want to merge the **feature/new-desing** branch into the **main** branch. Changing this values our page should look like this:
+
+![image](https://user-images.githubusercontent.com/61241231/166828907-41f6a84f-8d20-44e3-a723-5f1f8b36a3f4.png)
+
+We can click the "Create pull request" button and a page to add the title and the body of our pull request should appear. Don't forget to give a descriptive title and a small description of the changes you are pushing. Once completed we can click the "Create pull request".
+
+Perfect! We have now created a pull request and our changes are ready to be reviewed! 🥳
+
+Any questions, suggestions or feedback feel free to contact [me](https://github.com/mateoglzc).
+

@@ -1,4 +1,4 @@
-Making Pull requests is a crucial step in contributing to a project. So let's say you have been working on a feature for some while and are ready to implement it into the main project. As you might have heard, we can't simply merge our branch into the main branch. We need to make a pull request.
+Making Pull requests is a crucial step in contributing to a project. So let's say you have been working on a feature for some time and are ready to implement it into the main project. As you might have heard, we can't simply merge our branch into the main branch. We need to make a pull request.
 
 ## How can I make a pull request? 
 

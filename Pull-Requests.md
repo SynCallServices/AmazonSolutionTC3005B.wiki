@@ -150,7 +150,12 @@ Here we can change what branch we want to merge into another branch. In this cas
 
 ![image](https://user-images.githubusercontent.com/61241231/166828907-41f6a84f-8d20-44e3-a723-5f1f8b36a3f4.png)
 
-We can click the "Create pull request" button and a page to add the title and the body of our pull request should appear. Don't forget to give a descriptive title and a small description of the changes you are pushing. Once completed we can click the "Create pull request".
+We can click the "Create pull request" button and a page to add the title and the body of our pull request should appear. Don't forget to give a descriptive title and a small description of the changes you are pushing. 
+
+![image](https://user-images.githubusercontent.com/61241231/166829774-8433a8ad-4f7d-4178-b131-3bd7106d63a5.png)
+
+
+Once completed we can click the "Create pull request".
 
 Perfect! We have now created a pull request and our changes are ready to be reviewed! 🥳
 

@@ -1,0 +1,7 @@
+- Buttons: CA5A56
+- Icons: CA5A56 
+- Card: 8C3F51 
+- Search Bar: 231433 
+- Main Background: 673047 
+- Side Bar Background: 231433 
+- Text: White

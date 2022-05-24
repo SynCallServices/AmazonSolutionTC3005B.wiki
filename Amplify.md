@@ -28,7 +28,7 @@ Perfect! Now that we have our project and all it's dependencies installed we can
 
     The first step is to connect the our local project with our Amplify project.
 
-    - ``` amplify pull --appId <APP-ID> ```
+    - ``` amplify pull --appId <APP-ID> --envName <ENV-NAME>```
 
     After running this command your terminal will prompt you to enter a name for your local project. It will initially be set to the directory's name.
 

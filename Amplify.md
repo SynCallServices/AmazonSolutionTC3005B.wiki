@@ -88,6 +88,10 @@ Perfect! Now that we have our project and all it's dependencies installed we can
 
     Choose **us-east-1** and press enter.
 
+
+    When asked what app are you working on, choose: 
+    * synCall
+
     Perfect! Now amplify should start downloading and configuring the cloud project in your local machine.
 
     To be sure the project has configured correctly and you have the latest version, you can run this two commands:

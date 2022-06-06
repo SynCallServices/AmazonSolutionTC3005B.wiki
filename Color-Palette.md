@@ -6,3 +6,4 @@
 - Side Bar Background: 00274b
 - Other: 3E688F
 - Text: White
+- Hover: 0EC7B5

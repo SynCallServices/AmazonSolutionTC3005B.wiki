@@ -4,4 +4,5 @@
 - Search Bar: white
 - Main Background: 98BBD6 
 - Side Bar Background: 00274b
+- Other: 3E688F
 - Text: White

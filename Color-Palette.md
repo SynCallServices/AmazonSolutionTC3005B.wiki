@@ -2,7 +2,7 @@
 - Icons: 00abba
 - Card: 4078a3 
 - Search Bar: white
-- Main Background: 98BBD6 
+- Main Background: 6084A0 
 - Side Bar Background: 00274b
 - Other: 3E688F
 - Text: White
